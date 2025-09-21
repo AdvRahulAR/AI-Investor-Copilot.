@@ -1,0 +1,7 @@
+{
+  "name": "AI Analyst for Startup Evaluation",
+  "description": "A browser-based tool to generate investor-ready deal notes from founder materials using AI. All data is processed and stored locally on your device.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
